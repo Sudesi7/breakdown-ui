@@ -1,0 +1,12 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Optional global styles */
+body {
+  @apply bg-gradient-to-br from-brand-50 to-white min-h-screen font-sans;
+}
+
+.card {
+  @apply bg-white shadow-xl rounded-xl p-4;
+}
